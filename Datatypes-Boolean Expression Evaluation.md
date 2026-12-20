@@ -27,12 +27,12 @@ print("c:", c)
 print("d:", d)
 ```
 ## Output
-
+```
 a is False
 b is True
 c: 2
 d: 9
-
+```
 ## Result
 Thus, the Python program to evaluate and print the results of Boolean and arithmetic expressions involving True and False was successfully executed.
 
